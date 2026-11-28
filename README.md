@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simran — Editorial Developer Portfolio
 
 A dark, editorial portfolio inspired by the reference screenshot: monochrome portrait, oversized serif name, fine grid, restrained amber accents and clean project listings.
@@ -62,3 +63,6 @@ Import the GitHub repository into https://vercel.com/ and use:
 
 ## Current project selection
 Only CVInsight and Docker Full Stack Application are displayed. The Docker project repository link should be added after you share/confirm its GitHub URL.
+=======
+# Portfolio
+>>>>>>> 38e7c74b8e078b77844489e84e4f5acca24c6340
